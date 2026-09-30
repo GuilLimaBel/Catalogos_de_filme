@@ -21,3 +21,20 @@ Poder avaliar e fazer anotações sobre filmes de forma a deixar organizado e bo
  
  ## 3. Requisitos não funcionais (RNF)
  **RNF01** -- O sistema deve salvar todos os filmes cadastrados E Mostrar eles em ordem de assistido por último, mas os filmes que foram favorito devem aparecer primeiro. 
+
+
+ ## 4. Create Table (Modelo DRAW db)  Fluxogramas
+
+**Modelo DRAW db**
+![](imagens/create.png)
+
+
+**Fluxogramas**
+
+![](imagens/Cadastrar%20filme.png)
+
+![](imagens/catalogo_de_filme.png)
+
+![](imagens/Editar%20filme.png)
+
+![](imagens/Remover.png)
