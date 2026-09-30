@@ -23,7 +23,7 @@ Poder avaliar e fazer anotações sobre filmes de forma a deixar organizado e bo
  **RNF01** -- O sistema deve salvar todos os filmes cadastrados E Mostrar eles em ordem de assistido por último, mas os filmes que foram favorito devem aparecer primeiro. 
 
 
- ## 4. Create Table (Modelo DRAW db)  Fluxogramas
+ ## 4. Create Table (Modelo DRAW db) e Fluxogramas
 
 **Modelo DRAW db**
 ![](imagens/create.png)
